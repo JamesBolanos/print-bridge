@@ -3,7 +3,7 @@ module print-bridge
 go 1.26.10
 
 require (
-	fyne.io/fyne/v2 v2.8.2
+	fyne.io/fyne/v2 v2.8.3
 	github.com/gin-contrib/cors v1.7.10
 	github.com/gin-gonic/gin v1.12.0
 	github.com/stretchr/testify v1.12.1
